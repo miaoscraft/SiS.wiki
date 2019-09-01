@@ -9,3 +9,7 @@ enable-rcon=true            # 把这一项的false改为true以启用RCON
 rcon.port=25575             # 这一项为设置端口，这个端口要能被酷Q访问到才行，默认为25575
 rcon.password=YOUR_PASSWORD # 这一项为设置rcon密码，设置个复杂的密码然后不要告诉别人哦
 ```
+然后重启MC服务端，然后你就会看到一行`RCON running on 0.0.0.0:25575`，这样就算配置好啦。
+
+然后在插件的conf.toml文件里面配置：
+（未完待续）
