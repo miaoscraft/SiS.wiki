@@ -18,3 +18,6 @@ Address = "127.0.0.1:25575" # 游戏服务器地址:端口，必须写上端口�
 Password = "rcon_password" # 服务器RCON密码，server.properties文件里的rcon.password
 ```
 然后重载SiS插件，若MC服务器输出`Rcon connection from: /127.0.0.1`就说明SiS已经成功连接上啦～
+
+> 安全须知：RCON功能允许外部程序在MC服务器上直接执行命令，具有一定的危险性（比安装插件的危险性稍小），却是自动白名单系统之必须。
+请妥善保管好RCON的密码，防止泄漏；请保证（待续
