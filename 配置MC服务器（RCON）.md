@@ -1,0 +1,11 @@
+SiS插件是怎么做到添加白名单和执行自定义指令的呢？
+
+## RCON
+嗯就是这么个玩意，但是如果你不按我说的把它配置好，SiS就没法帮你管理白名单。
+
+首先要请服主您修改服务端的server.properties文件以启用服务端的RCON功能：
+```properties
+enable-rcon=true            # 把这一项的false改为true以启用RCON
+rcon.port=25575             # 这一项为设置端口，这个端口要能被酷Q访问到才行，默认为25575
+rcon.password=YOUR_PASSWORD # 这一项为设置rcon密码，设置个复杂的密码然后不要告诉别人哦
+```
