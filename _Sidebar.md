@@ -6,4 +6,4 @@
 ### 配置
 配置Q群及管理  
 [配置MC服务器](https://github.com/miaoscraft/SiS/wiki/配置MC服务器（RCON）)   
-配置数据库（可选）
+[配置数据库](https://github.com/miaoscraft/SiS/wiki/配置数据库（高级）)（可选）
