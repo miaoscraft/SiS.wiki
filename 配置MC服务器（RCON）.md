@@ -11,5 +11,10 @@ rcon.password=YOUR_PASSWORD # 这一项为设置rcon密码，设置个复杂的�
 ```
 然后重启MC服务端，然后你就会看到一行`RCON running on 0.0.0.0:25575`，这样就算配置好啦。
 
-然后在插件的conf.toml文件里面配置：
-（未完待续）
+然后在插件的conf.toml文件里面配置：  
+```toml
+[RCON] # RCON配置
+Address = "127.0.0.1:25575" # 游戏服务器地址:端口，必须写上端口，端口为server.properties文件里填写的rcon.port
+Password = "rcon_password" # 服务器RCON密码，server.properties文件里的rcon.password
+```
+然后重载SiS插件，若MC服务器输出`Rcon connection from: /127.0.0.1`就说明SiS已经成功连接上啦～
